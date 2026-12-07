@@ -11,6 +11,7 @@ nav:
     - Home: index.md
 
     - Getting Started:
+        - Learning Pathways: gettingStarted/learningPathways.md
         - Getting Started with Betfair: gettingStarted/betfairHowTo.md
         - Betting Glossary: gettingStarted/bettingGlossary.md
         - Commission and Charges: gettingStarted/commission.md
@@ -19,7 +20,7 @@ nav:
         - Cashback 2nd Markets: gettingStarted/2ndPlaceVoid.md
         - Exactas & Quinella: gettingStarted/exactaQuinella.md
 
-    - Betfair Data: 
+    - Betfair Data:
         - CSV Files: data/dataListing.md
         - Historic Data Site: data/usingHistoricDataSite.md
         - Making Sense of the Stream Files: data/historicStreamFiles.md
@@ -27,12 +28,18 @@ nav:
         - Converting JSON Stream Data to CSV: data/jsonToCsvRevisited/index.md
 
     - Betfair API:
-        - API resources: api/apiResources.md
-        - Creating certificates with OpenSSL: api/apiCertificatesOpenSSL.md
+        - Your First 60 Minutes with the API: api/firstSixtyMinutes.md
+        - API Access Map — Keys, Certificates and Login: api/apiAccessMap.md
         - Betfair Australia - How to access the Betfair API: api/apiappkey.md
-        - Betfair API Tutorial (R): api/apiRtutorial.md
+        - Creating certificates with OpenSSL: api/apiCertificatesOpenSSL.md
+        - Understanding the Betfair Data Model: api/apiDataModel.md
         - Betfair API Tutorial (Python): api/apiPythontutorial.md
-            
+        - Betfair API Tutorial (R): api/apiRtutorial.md
+        - Placing, Replacing and Cancelling Orders: api/apiPlacingOrders.md
+        - Streaming API Fundamentals: api/apiStreamingFundamentals.md
+        - Troubleshooting the Betfair API: api/apiTroubleshooting.md
+        - API resources: api/apiResources.md
+
     - Modelling:
         - Datathon:
             - Brownlow Medal Datathon: modelling/brownlowDatathon.md
@@ -87,6 +94,10 @@ nav:
             - How to Automate — Part 4: tutorials/How_to_Automate_4.md
             - How to Automate — Part 5: tutorials/How_to_Automate_5.md
 
+        - Going Live:
+            - Safeguards — Kill Switches, Exposure Limits and Fat-Finger Protection: tutorials/productionSafeguards.md
+            - Paper Trading and a Staged Go-Live Plan: tutorials/paperTradingGoLive.md
+
         - Backtesting:
             - Hub Predictions Model: tutorials/hubPredictionsModel.md
             - Back testing ratings in Python: tutorials/backtestingRatingsTutorial.md
@@ -126,20 +137,20 @@ theme:
         -   scheme: betfair
             primary: amber
             accent: orange
-            media: "(prefers-color-scheme: light)" 
+            media: "(prefers-color-scheme: light)"
             toggle:
                 icon: material/weather-night
                 name: Switch to dark mode
         -   scheme: slate
             primary: amber
             accent: orange
-            media: "(prefers-color-scheme: dark)" 
+            media: "(prefers-color-scheme: dark)"
             toggle:
                 icon: material/weather-sunny
                 name: Switch to light mode
     font:
         text: 'Roboto'
-        code: 'Roboto Mono' 
+        code: 'Roboto Mono'
     features:
         - toc.integrate
         - navigation.instant
@@ -150,7 +161,7 @@ theme:
         - search.suggest
         - search.highlight
         - search.share
- 
+
 # Extensions
 markdown_extensions:
     - admonition
@@ -204,4 +215,6 @@ extra_css:
 
 extra_javascript:
     - js/scripts.js
+    # Mermaid is hosted locally because the unpkg CDN was not reachable.
+    # Save mermaid.min.js to src/js/ (see the Mermaid setup steps).
     - js/mermaid.min.js
